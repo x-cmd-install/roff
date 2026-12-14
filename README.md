@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 2 | 29 | 7 | 5 | 9 | 27 |
-| 360d | 2025-12-18 | 2 | 29 | 7 | 8 | 12 | 60 |
-| last720d | 2024-12-23 | 2 | 29 | 7 | 8 | 12 | 60 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 2 | 29 | 7 | 5 | 9 | 27 |
+| 360d | 2025-12-19 | 2 | 29 | 7 | 8 | 12 | 60 |
+| last720d | 2024-12-24 | 2 | 29 | 7 | 8 | 12 | 60 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for roff lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:53:14Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:44:43Z._
